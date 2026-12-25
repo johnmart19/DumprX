@@ -1,3 +1,24 @@
+## This fork
+
+DumprX unpacks stock firmware from a file, a folder or a link. This is [DumprX/DumprX](https://github.com/DumprX/DumprX) with one change: setup supports Ubuntu 26.04.
+
+- `setup.sh` picks package names that exist on your release, such as `7zip` or the older `p7zip-full`.
+- It turns on Ubuntu's `universe` and `multiverse` sources, where some of the archive tools are.
+- Less common archive tools, such as `unace` and `arj`, are skipped when your release does not have them.
+
+The dumper itself is the same as upstream.
+
+```bash
+git clone https://github.com/johnmart19/DumprX
+cd DumprX
+./setup.sh                 # once, asks for sudo
+./dumper.sh 'firmware.zip' # or a folder, or a link in single quotes
+```
+
+The result is in `out/`. Keep the project in a path without spaces. The upstream README follows, with all formats and upload options.
+
+---
+
 <div align="center">
 
   <h1>DumprX</h1>
